@@ -158,6 +158,11 @@
       border-left: 4px solid var(--strong);
     }
 
+    .wk dl { margin: 6px 0 0; display: grid; grid-template-columns: 76px 1fr; gap: 2px 10px; font-size: 13.5px; }
+    .wk dt { color: var(--soft); }
+    .wk dd { margin: 0; }
+    .wk.done { background: var(--fill); }
+    table.days td:first-child { white-space: nowrap; }
     .flag {
       display: inline-block;
       font-size: 12px;
@@ -305,125 +310,79 @@
     <h2>八週大方向（12/19 更新）</h2>
     <p>目標調整為：<strong>12/31 前完成第一階段所有功能及完整帳務驗證</strong>，1/1 起 Excel 與新系統雙軌運作。這是有挑戰的目標，<strong>驗算沒通過就不移轉</strong>，不會為了趕日期把錯的資料搬上去。</p>
     <div class="weeks">
-      <div class="wk trial"><b class="no">第 1–2 週</b>
+      <div class="wk done"><b class="no">第 1–2 週</b>
         <div>
-          <div class="t">計費規則確認、建檔、試跑<span class="flag">已完成試跑</span></div>
-          <div class="c">12/8–12/21。功能進度已超前，接下來重點是人工驗算</div>
+          <div class="t">計費規則確認、建檔<span class="flag">已完成</span></div>
+          <div class="c">12/8–12/21 試跑</div>
+          <dl><dt>結果</dt><dd>功能進度已超前；接下來重點是人工驗算</dd></dl>
         </div>
       </div>
-    </div>
-
-    <h3>年底 13 天日程（第 3–4 週）</h3>
-    <div class="weeks">
-      <div class="wk"><b class="no">12/19（六）</b>
+      <div class="wk"><b class="no">第 3 週</b>
         <div>
-          <div class="t">租金</div>
-          <div class="c">月繳、半年繳、年繳、公司戶租金；UI 架構</div>
+          <div class="t">功能完成、第一次完整驗證<span class="flag">續行（一）</span></div>
+          <div class="c">12/22–12/28（實際從 12/19 開始，見下方日程）</div>
+          <dl><dt>你</dt><dd>依年底日程完成全部功能，12/21 確認所有規則，12/26–12/28 驗證與修正</dd><dt>我</dt><dd>代表性房間與案例逐筆對答案；規則沒確認的不讓 AI 自己假設</dd><dt>完成</dt><dd>每種金額規則都測過，測試金額全部正確</dd><dt>時數</dt><dd>5 小時</dd></dl>
         </div>
       </div>
-      <div class="wk"><b class="no">12/20（日）</b>
+      <div class="wk"><b class="no">第 4 週</b>
         <div>
-          <div class="t">水電與附加費用</div>
-          <div class="c">水電費、公電分攤、租約固定額外費用；左側選單</div>
+          <div class="t">年底移轉、上線<span class="flag">檢查點</span></div>
+          <div class="c">12/29–1/4</div>
+          <dl><dt>你</dt><dd>12/29 回歸測試與試移轉；12/30 Go／No-Go；12/31 正式移轉與期初核對；1/1 開始雙軌</dd><dt>我</dt><dd>Go／No-Go 清單；移轉前後筆數、欠款、預收餘額一致</dd><dt>完成</dt><dd>驗算通過才移轉；沒通過就照應變處理，不強行移轉</dd><dt>時數</dt><dd>5 小時</dd></dl>
         </div>
       </div>
-      <div class="wk"><b class="no">12/21（一）</b>
-        <div>
-          <div class="t">規則確認<span class="flag">檢查點</span></div>
-          <div class="c">特殊計費、零元確認；確認所有計費及帳務規則</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/22（二）</b>
-        <div>
-          <div class="t">出帳</div>
-          <div class="c">出帳、合併帳單、帳單調整</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/23（三）</b>
-        <div>
-          <div class="t">收款</div>
-          <div class="c">收款、少付、分次付款、合併收款、未繳</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/24（四）</b>
-        <div>
-          <div class="t">帳務異動</div>
-          <div class="c">作廢、退款、溢繳、結轉、帳戶餘額</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/25（五）</b>
-        <div>
-          <div class="t">UI 整合</div>
-          <div class="c">UI 整合、搜尋、Dashboard、操作防呆</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/26（六）</b>
-        <div>
-          <div class="t">全功能驗證<span class="flag">檢查點</span></div>
-          <div class="c">全功能及代表性案例驗證</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/27（日）</b>
-        <div>
-          <div class="t">歷史帳單驗算</div>
-          <div class="c">歷史帳單驗算、Excel 比對、跨月計費</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/28（一）</b>
-        <div>
-          <div class="t">修正</div>
-          <div class="c">帳務差異修正、UI 問題修正</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/29（二）</b>
-        <div>
-          <div class="t">回歸與試移轉</div>
-          <div class="c">完整回歸測試、正式資料試移轉</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/30（三）</b>
-        <div>
-          <div class="t">最終驗算<span class="flag">檢查點</span></div>
-          <div class="c">最終驗算、上線條件確認（Go／No-Go）</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">12/31（四）</b>
-        <div>
-          <div class="t">最終驗收與移轉</div>
-          <div class="c">最終驗收、正式資料移轉及核對</div>
-        </div>
-      </div>
-      <div class="wk"><b class="no">1/1（五）</b>
-        <div>
-          <div class="t">正式雙軌<span class="flag">上線</span></div>
-          <div class="c">Excel 與新系統正式雙軌運作</div>
-        </div>
-      </div>
-    </div>
-    <p class="note">備份並試還原、版本確認、獨立測試環境，以及當天要用到的計費規則確認，都併在當天的工作裡先做，不另外占用日子。</p>
-
-    <h3>1 月（第 5–8 週）</h3>
-    <div class="weeks">
       <div class="wk"><b class="no">第 5 週</b>
         <div>
           <div class="t">上線問題修正與複核</div>
-          <div class="c">1/1–1/11：記錄實際上線遇到的問題、修正、跟 Excel 逐筆複核</div>
+          <div class="c">1/5–1/11</div>
+          <dl><dt>你</dt><dd>記錄實際上線遇到的問題並修正；1/10 繳費期限後對收款和未繳</dd><dt>我</dt><dd>新系統和 Excel 逐戶對：應收、實收、欠款</dd><dt>完成</dt><dd>差異都找到原因並修正</dd><dt>時數</dt><dd>2 小時</dd></dl>
         </div>
       </div>
-      <div class="wk"><b class="no">第 6–7 週</b>
+      <div class="wk"><b class="no">第 6 週</b>
         <div>
-          <div class="t">營運穩定</div>
-          <div class="c">日常對帳、跨月計費複驗、依實際使用回饋調整畫面細節</div>
+          <div class="t">收款對帳、例外狀況處理<span class="flag">續行（二）</span></div>
+          <div class="c">1/12–1/18</div>
+          <dl><dt>你</dt><dd>1 月收款對帳、逾期催繳；遇到退租、換房、電表故障，照暫時流程處理並記錄</dd><dt>我</dt><dd>抽查收款與逾期；一起定例外狀況的暫時處理流程</dd><dt>完成</dt><dd>1 月收款兩邊一致；例外都有紀錄</dd><dt>時數</dt><dd>4 小時</dd></dl>
+        </div>
+      </div>
+      <div class="wk"><b class="no">第 7 週</b>
+        <div>
+          <div class="t">2 月出帳、自己能維運</div>
+          <div class="c">1/19–1/25</div>
+          <dl><dt>你</dt><dd>出 2 月帳單（含年繳、半年繳到期）；自己從頭做完一個小功能（例如租約到期提醒）；整理維運清單、給同仁的操作說明</dd><dt>我</dt><dd>抽查 2 月出帳；審查你做的功能：情境、測試、部署、版本號</dd><dt>完成</dt><dd>2 月帳單正確；你能獨立完成一個功能</dd><dt>時數</dt><dd>4 小時</dd></dl>
         </div>
       </div>
       <div class="wk"><b class="no">第 8 週</b>
         <div>
-          <div class="t">月結與結案</div>
-          <div class="c">1 月月結、核對 2 月期初；第一階段結案，一起排第二階段</div>
+          <div class="t">1 月月結、結案<span class="flag">檢查點</span></div>
+          <div class="c">1/26–2/1</div>
+          <dl><dt>你</dt><dd>完成 1 月月結、核對 2 月期初；整理問題清單與第二階段需求</dd><dt>我</dt><dd>逐館、逐付款人核帳；一起定停用 Excel 的條件（例如連續兩個月零差異）；第二階段提案</dd><dt>完成</dt><dd>兩邊帳一致；第一階段結案</dd><dt>時數</dt><dd>4 小時</dd></dl>
         </div>
       </div>
     </div>
-    <p class="note">雙軌至少維持 1～2 個月，帳都對了才停用 Excel。</p>
+    <p class="note">我的時數：第 3–5 週 5＋5＋2＝12 小時，第 6–8 週 4＋4＋4＝12 小時，費用不變。雙軌至少維持 1～2 個月，帳都對了才停用 Excel。</p>
+
+    <h3>年底日程（12/19–1/1）</h3>
+    <div class="wrap">
+      <table class="days">
+        <tr><th>日期</th><th>要做的事</th></tr>
+        <tr><td>12/19（六）</td><td>月繳、半年繳、年繳、公司戶租金；UI 架構</td></tr>
+        <tr><td>12/20（日）</td><td>水電費、公電分攤、租約固定額外費用；左側選單</td></tr>
+        <tr><td>12/21（一）</td><td>特殊計費、零元確認；<strong>確認所有計費及帳務規則</strong></td></tr>
+        <tr><td>12/22（二）</td><td>出帳、合併帳單、帳單調整</td></tr>
+        <tr><td>12/23（三）</td><td>收款、少付、分次付款、合併收款、未繳</td></tr>
+        <tr><td>12/24（四）</td><td>作廢、退款、溢繳、結轉、帳戶餘額</td></tr>
+        <tr><td>12/25（五）</td><td>UI 整合、搜尋、Dashboard、操作防呆</td></tr>
+        <tr><td>12/26（六）</td><td>全功能及代表性案例驗證</td></tr>
+        <tr><td>12/27（日）</td><td>歷史帳單驗算、Excel 比對、跨月計費</td></tr>
+        <tr><td>12/28（一）</td><td>帳務差異修正、UI 問題修正</td></tr>
+        <tr><td>12/29（二）</td><td>完整回歸測試、正式資料試移轉</td></tr>
+        <tr><td>12/30（三）</td><td><strong>最終驗算、上線條件確認（Go／No-Go）</strong></td></tr>
+        <tr><td>12/31（四）</td><td>最終驗收、正式資料移轉及核對</td></tr>
+        <tr><td>1/1（五）</td><td><strong>Excel 與新系統正式雙軌運作</strong></td></tr>
+      </table>
+    </div>
+    <p class="note">備份並試還原、版本確認、獨立測試環境，以及當天要用到的計費規則確認，都併在當天的工作裡先做，不另外占用日子。</p>
 
     <h3>幾個原則</h3>
     <ul>
